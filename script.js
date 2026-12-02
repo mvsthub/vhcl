@@ -270,7 +270,7 @@ const COLS = [
   { h: 'Category', w: 130, v: r => r.cat, t: r => `<td>${esc(r.cat)}</td>` },
   { h: 'User complaint', w: 440, v: r => r.complaint, t: r => `<td>${esc(r.complaint)}</td>` },
   { h: 'PR no', w: 200, v: r => cell(r, 13), t: r => `<td>${esc(cell(r, 13))}</td>` },
-  { h: 'Progress', w: 680, v: r => lastLine(r), t: r => `<td class="st"><div class="prog-short">${esc(lastLine(r).slice(0, 170))}</div><div class="prog-full">${esc(r.status.trim())}</div></td>` },   // click the row to read everything
+  { h: 'Progress', w: 680, v: r => lastLine(r), t: r => `<td class="st"><div class="prog-short">${esc(lastLine(r).slice(0, 140))}</div><div class="prog-full">${esc(r.status.trim())}</div></td>` },   // click the row to read everything
   { h: 'Mechanic', w: 216, v: r => cell(r, 16), t: r => `<td>${esc(cell(r, 16))}</td>` },
   { h: 'Repair method', w: 130, v: r => cell(r, 17), t: r => `<td>${esc(cell(r, 17))}</td>` },   // column R
   { h: 'Panel workshop / supplier', w: 240, v: r => cell(r, 18), t: r => `<td>${esc(cell(r, 18))}</td>` },
