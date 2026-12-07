@@ -1,7 +1,7 @@
 /* Edit this file once. You never need to touch it when script.js or index.html are updated. */
 const CONFIG = {
   // Your Google Apps Script web app URL (Deploy > Manage deployments). It must end in /exec
-  API_URL: 'https://script.google.com/macros/s/AKfycbyBMnMO5169J6dGm69plfUMW-Eb8Ur98iJ7t5n4NyWFfaHfTEOlklygAd7KA2GswPHm/exec',
+  API_URL: 'https://script.google.com/macros/s/AKfycbwXbvqOodL07kZeimcdGt72GJptsNJkaNPZoy1MCyFxx4D0CsejDS9gT1Y2-y4HYYRI/exec',
 
   // How often (seconds) the website checks the sheet for changes
   POLL_SEC: 10,
